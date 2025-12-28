@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizApp</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Quiz App</span></div>
+  <button id="themeToggle">Dark Mode</button>
+</header>
+
+<main class="container">
+  <div class="quiz-card">
+
+    <div class="top">
+      <span>Question <strong id="qNo">1</strong>/20</span>
+      <span>Remaining time:<strong id="time">5:00</strong></span>
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <h2 id="question"></h2>
+
+    <div class="options">
+      <label>
+        <input type="radio" name="opt" value="0"><span></span>
+      </label>
+      <label>
+        <input type="radio" name="opt" value="1"><span></span>
+      </label>
+      <label>
+        <input type="radio" name="opt" value="2"><span></span>
+      </label>
+      <label>
+        <input type="radio" name="opt" value="3"><span></span>
+      </label>
+    </div>
+
+    <div class="actions">
+      <button id="prev">Previous</button>
+      <button id="next">Next</button>
+      <button id="submit">Submit</button>
+    </div>
+
+    <div class="result" id="result">
+      <h2 id="resultTitle">Quiz Result</h2>
+      <p>Correct: <strong id="correct"></strong></p>
+      <p>Wrong: <strong id="wrong"></strong></p>
+      <p>Score: <strong id="score"></strong></p>
+      <p>Percentage: <strong id="percent"></strong>%</p>
+      <p>Best Score: <strong id="best"></strong></p>
+      <button onclick="restart()">Restart Quiz</button>
+    </div>
+
+  </div>
+</main>
+
+<script src="index.js"></script>
+</body>
+</html>
+
